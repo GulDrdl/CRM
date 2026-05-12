@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.venv/
+*.env
+backend/.env
+frontend/.env
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# Runtime import files (PII)
+backend/instance/imports/*
+!backend/instance/imports/.gitkeep
+!backend/instance/imports/logs/
+backend/instance/imports/logs/*
+!backend/instance/imports/logs/.gitkeep
