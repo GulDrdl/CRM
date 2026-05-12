@@ -13,6 +13,7 @@ frontend/.env
 
 # Node
 node_modules/
+frontend/dist/
 
 # Runtime import files (PII)
 backend/instance/imports/*
