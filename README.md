@@ -86,7 +86,7 @@ A full-stack SaaS CRM system with Flask backend and React frontend.
 
    5. Start the backend:
       ```bash
-      /Users/gul/Desktop/projects/CRM.2/.venv/bin/python run.py
+      /Users/...../python run.py
       ```
 
    The API runs on `http://localhost:5000` by default.
